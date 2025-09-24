@@ -1,0 +1,12 @@
+## This file contains example configuration for local development
+## Copy this file to local.properties and update the paths for your system
+
+# Location of the Android SDK
+# On macOS/Linux:
+# sdk.dir=/Users/username/Library/Android/sdk
+# 
+# On Windows:
+# sdk.dir=C\:\\Users\\username\\AppData\\Local\\Android\\sdk
+
+# Example for macOS:
+sdk.dir=/Users/YOUR_USERNAME/Library/Android/sdk
